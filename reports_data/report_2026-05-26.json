@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "admin_name": "Еллена",
+      "time_start": "10:00",
+      "time_end": "11:00",
+      "nal_prixod": 5000.0,
+      "beznal_prixod": 3000.0,
+      "nal_vytraty": 200.0,
+      "beznal_vytraty": 100.0,
+      "zalishok_next": 0.0,
+      "timestamp": "2026-05-26 20:03:52"
+    },
+    {
+      "admin_name": "Еллена",
+      "colleagues": [
+        "Valeria 15:00-22:00",
+        "Валентин 15:00-22:00"
+      ],
+      "time_start": "7:00",
+      "time_end": "22:00",
+      "nal_prixod": 5000.0,
+      "beznal_prixod": 10000.0,
+      "nal_vytraty": 200.0,
+      "beznal_vytraty": 500.0,
+      "zalishok_next": 500.0,
+      "timestamp": "2026-05-26 20:37:35"
+    }
+  ]
+}
