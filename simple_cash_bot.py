@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 import telebot
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 
-TELEGRAM_TOKEN = "8826656917:AAHRDxS_q_vgWJ3sjvs67zY4V1Iqoq4sJDs"
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 BOT_NAME = "💪 PFIT Inkassa"
 bot = telebot.TeleBot(TELEGRAM_TOKEN, parse_mode="HTML")
 REPORTS_DIR = "./reports_data"
